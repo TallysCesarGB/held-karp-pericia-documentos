@@ -148,7 +148,7 @@ e escolhe a 14. Essa decisão deixa as tiras **16, 17 e 18 isoladas** no fim, e 
 - **Roteiro didático:** capítulos (força bruta → retrocesso → compatibilidade → Held-Karp → resultados)
   que narram cada etapa.
 
-<div align="center"><img src="docs/images/app-laboratorio.gif" alt="Laboratório executando os algoritmos e exibindo o ranking final" width="760"></div>
+<div align="center"><img src="docs/images/app-laboratorio.png" alt="Laboratório executando os algoritmos e exibindo o ranking final" width="760"></div>
 
 ## 🏗 Arquitetura
 
